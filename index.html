@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+    <div class="list-body">
+
+        <h1>To-Do List</h1>
+
+        <div class="add-row">
+            <label for="taskInput"> </label>
+            <input type="text" id="taskInput" placeholder="Enter a new task"
+            >
+            <button type="button" class="add-btn" onclick="addTask()">
+                Add
+            </button>
+        </div>
+
+        <div class="task-row">
+            <input type="text" id="task1" value="How To Dev" >
+            <button type="button" class="delete-btn" onclick="deleteTask('task1')">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+        </div>
+
+        <div class="task-row">
+            <input type="text" id="task2" value="JavaScript" readonly>
+            <button type="button" class="delete-btn" onclick="deleteTask('task2')">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+        </div>
+
+        <div class="task-row">
+            <input type="text" id="task3" value="HTML5" readonly>
+            <button type="button" class="delete-btn" onclick="deleteTask('task3')">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+        </div>
+
+        <div class="task-row">
+            <input type="text" id="task4" value="CSS3" readonly>
+            <button type="button" class="delete-btn" onclick="deleteTask('task4')">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
